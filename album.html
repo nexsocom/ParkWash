@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Album | ParkWash (archive)</title>
+  <meta name="description" content="Photos from the ParkWash days. This album was added later, after VALE was founded." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+
+<body>
+  <p class="archive-bar">ParkWash no longer exists. This site is an archive. <a href="archive.html">Read more</a></p>
+
+  <header class="nav">
+    <a href="index.html" class="logo">ParkWash</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="album.html" aria-current="page">Album</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="album">
+    <h1>Album</h1>
+    <p class="album-intro">Photos from the ParkWash days. This page was added later, after VALE was founded.</p>
+
+    <div class="album-grid">
+      <button type="button" class="wide" data-photo="photos/night-work.jpg">
+        <img src="photos/night-work.jpg" srcset="photos/night-work-800.jpg 800w, photos/night-work.jpg 1600w" sizes="(min-width: 760px) 1240px, 100vw" alt="Cleaning a BMW at night next to a work lamp">
+      </button>
+      <button type="button" class="big" data-photo="photos/blue-interior.jpg">
+        <img src="photos/blue-interior.jpg" srcset="photos/blue-interior-800.jpg 800w, photos/blue-interior.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="BMW interior in blue light">
+      </button>
+      <button type="button" class="small" data-photo="photos/cup-holder.jpg">
+        <img src="photos/cup-holder.jpg" srcset="photos/cup-holder-800.jpg 800w, photos/cup-holder.jpg 1600w" sizes="(min-width: 760px) 510px, 100vw" alt="Cup holders in green light" loading="lazy">
+      </button>
+      <button type="button" class="small" data-photo="photos/mirror.jpg">
+        <img src="photos/mirror.jpg" srcset="photos/mirror-800.jpg 800w, photos/mirror.jpg 1600w" sizes="(min-width: 760px) 510px, 100vw" alt="Side mirror of a BMW" loading="lazy">
+      </button>
+      <button type="button" class="big" data-photo="photos/seats.jpg">
+        <img src="photos/seats.jpg" srcset="photos/seats-800.jpg 800w, photos/seats.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="Leather seats in the sun" loading="lazy">
+      </button>
+      <button type="button" class="wide" data-photo="photos/side.jpg">
+        <img src="photos/side.jpg" srcset="photos/side-800.jpg 800w, photos/side.jpg 1600w" sizes="(min-width: 760px) 1240px, 100vw" alt="Side view of a grey BMW i4 in front of a brick wall" loading="lazy">
+      </button>
+      <button type="button" class="big" data-photo="photos/mach-e.jpg">
+        <img src="photos/mach-e.jpg" srcset="photos/mach-e-800.jpg 800w, photos/mach-e.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="Badge of a blue Mustang Mach-E" loading="lazy">
+      </button>
+      <button type="button" class="small" data-photo="photos/emblem.jpg">
+        <img src="photos/emblem.jpg" srcset="photos/emblem-800.jpg 800w, photos/emblem.jpg 1600w" sizes="(min-width: 760px) 510px, 100vw" alt="BMW emblem on the bonnet" loading="lazy">
+      </button>
+      <button type="button" class="small" data-photo="photos/rear.jpg">
+        <img src="photos/rear.jpg" srcset="photos/rear-800.jpg 800w, photos/rear.jpg 1600w" sizes="(min-width: 760px) 510px, 100vw" alt="Rear light and badge of a BMW i4" loading="lazy">
+      </button>
+      <button type="button" class="big" data-photo="photos/night-interior.jpg">
+        <img src="photos/night-interior.jpg" srcset="photos/night-interior-800.jpg 800w, photos/night-interior.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="BMW interior at night" loading="lazy">
+      </button>
+    </div>
+  </main>
+
+  <dialog class="viewer" aria-label="Photo">
+    <img src="" alt="">
+    <button type="button" aria-label="Close">&times;</button>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>ParkWash no longer exists. This website is managed by <a href="https://vale.codes">VALE</a> and kept online as a study project from the founder's student years.</p>
+    <p class="footer-links"><a href="archive.html">About this archive</a> <a href="https://vale.codes">vale.codes</a></p>
+  </footer>
+
+  <script src="album.js"></script>
+</body>
+</html>

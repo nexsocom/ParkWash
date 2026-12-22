@@ -77,3 +77,23 @@ document.querySelectorAll('.nav-links a').forEach(link => {
     underline.style.width = "0%";
   });
 });
+
+/* ---------------------------
+   Wheel gets clean while scrolling
+---------------------------- */
+const wheel = document.querySelector('.wheel');
+if (wheel) {
+  const cleanWheel = () => {
+    const h = window.innerHeight;
+    const box = wheel.parentElement.getBoundingClientRect();
+    const sticky = getComputedStyle(wheel).position === 'sticky';
+    const p = sticky
+      ? (h * 0.5 - box.top) / (box.height * 0.85)
+      : (h * 0.7 - wheel.getBoundingClientRect().top) / (h * 0.55);
+    wheel.style.setProperty('--clean', Math.max(0, Math.min(1, p)) * 100 + '%');
+    wheel.classList.toggle('still', p <= 0 || p >= 1);
+  };
+  window.addEventListener('scroll', cleanWheel, { passive: true });
+  window.addEventListener('resize', cleanWheel);
+  cleanWheel();
+}
