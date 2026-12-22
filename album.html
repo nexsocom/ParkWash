@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Album | ParkWash (archive)</title>
   <meta name="description" content="Photos from the ParkWash days. This album was added later, after VALE was founded." />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 
 <body>
@@ -13,13 +13,13 @@
 
   <header class="nav">
     <a href="index.html" class="logo">ParkWash</a>
-    <nav>
-      <a href="index.html">Home</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu">
       <a href="index.html#about">About</a>
       <a href="index.html#services">Services</a>
       <a href="index.html#reviews">Reviews</a>
       <a href="album.html" aria-current="page">Album</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="index.html#contact" class="menu-only">Contact</a>
     </nav>
   </header>
 
@@ -72,6 +72,7 @@
     <p class="footer-links"><a href="archive.html">About this archive</a> <a href="https://vale.codes">vale.codes</a></p>
   </footer>
 
+  <script src="menu.js"></script>
   <script src="album.js"></script>
 </body>
 </html>

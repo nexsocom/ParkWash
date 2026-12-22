@@ -16,6 +16,7 @@ body {
 header.nav {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 22px 40px;
   background: rgba(20, 20, 22, 0.65);
   backdrop-filter: blur(12px);
@@ -31,7 +32,7 @@ header.nav {
 }
 
 nav a {
-  margin-left: 22px;
+  margin-left: 34px;
   color: #cfcfd4;
   text-decoration: none;
   transition: 0.3s;
@@ -39,6 +40,81 @@ nav a {
 
 nav a:hover {
   color: #fff;
+}
+
+.menu-button,
+.menu .menu-only {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  header.nav {
+    padding: 14px 25px;
+  }
+
+  nav a {
+    margin-left: 22px;
+  }
+
+  header.nav:has(.menu) {
+    background: #121214;
+  }
+
+  #services,
+  #reviews,
+  #contact {
+    scroll-margin-top: 24px;
+  }
+
+  .menu-button {
+    display: block;
+    padding: 8px 0 8px 24px;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.7;
+    cursor: pointer;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 6px 25px 26px;
+    background: #121214;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.3s, transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0.3s;
+  }
+
+  .menu.open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .menu a,
+  .menu .menu-only {
+    display: block;
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+}
+
+.menu-button:focus-visible,
+nav a:focus-visible,
+a.logo:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 /* Hero Section */
@@ -569,10 +645,10 @@ h2 + .reviews-band {
   left: 0;
   bottom: 0;
   height: clamp(300px, 55.3vw - 328px, 80%);
-  aspect-ratio: 767 / 964;
+  aspect-ratio: 865 / 1082;
   background: linear-gradient(40deg, #26262a 0%, #74747b 44%, #dcdce0 90%);
-  -webkit-mask: url("vale-horse.svg") left bottom / 100% 100% no-repeat;
-  mask: url("vale-horse.svg") left bottom / 100% 100% no-repeat;
+  -webkit-mask: url("vale-horse.svg?v=2") left bottom / 100% 100% no-repeat;
+  mask: url("vale-horse.svg?v=2") left bottom / 100% 100% no-repeat;
   animation: horseRise 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
@@ -597,6 +673,10 @@ h2 + .reviews-band {
 @media (prefers-reduced-motion: reduce) {
   .hero::before {
     animation: none;
+  }
+
+  .menu {
+    transition: none;
   }
 }
 

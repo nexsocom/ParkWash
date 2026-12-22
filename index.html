@@ -9,23 +9,23 @@
 
   <title>ParkWash (archive)</title>
   <meta name="description" content="ParkWash no longer exists. This website is an archive managed by VALE and offers no services." />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 
 <body>
   <!-- ARCHIVE BAR -->
-  <p class="archive-bar">ParkWash no longer exists. This site is an archive. <a href="archive.html">Read more</a></p>
+  <p id="top" class="archive-bar">ParkWash no longer exists. This site is an archive. <a href="archive.html">Read more</a></p>
 
   <!-- NAV -->
   <header class="nav">
-    <div class="logo">ParkWash</div>
-    <nav>
-      <a href="#home">Home</a>
+    <a href="#top" class="logo">ParkWash</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#reviews">Reviews</a>
       <a href="album.html">Album</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="menu-only">Contact</a>
     </nav>
   </header>
 
@@ -210,6 +210,7 @@
     <p class="footer-links"><a href="archive.html">About this archive</a> <a href="https://vale.codes">vale.codes</a></p>
   </footer>
 
+  <script src="menu.js"></script>
   <script src="script.js?v=3"></script>
   <script src="logoloop.js"></script>
 </body>
