@@ -352,15 +352,42 @@ h2 + .reviews-band {
 }
 
 /* ------------------------------------------- */
-/*  SERVICES SIDE BY SIDE                      */
+/*  SERVICES: BASIC ALWAYS, THEN 3 PACKAGES    */
 /* ------------------------------------------- */
 #services {
-  max-width: 1240px;
+  max-width: 1080px;
+}
+
+.service-base {
+  padding: 30px 24px;
+  background: #18181b;
+  border: 1px solid #2e2e33;
+  border-radius: 16px;
+}
+
+#services .service-base h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.service-base p,
+.services-plus {
+  color: #b1b1b7;
+}
+
+.service-base .services {
+  display: grid;
+  gap: 4px 24px;
+  margin-top: 18px;
+}
+
+.services-plus {
+  margin: 44px 0 30px;
 }
 
 .services-grid {
   display: grid;
-  gap: 48px 32px;
+  gap: 44px 32px;
 }
 
 .services-grid h3 {
@@ -368,18 +395,21 @@ h2 + .reviews-band {
 }
 
 @media (min-width: 600px) {
-  .services-grid {
+  .service-base .services {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (min-width: 1000px) {
+@media (min-width: 760px) {
   .services-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
+}
 
-  .services-grid h3 {
-    height: 44px;
+@media (min-width: 1000px) {
+  .service-base .services {
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-evenly;
   }
 }
 
